@@ -3,6 +3,17 @@
 Sürümler `vMAJOR.MINOR.PATCH` etiketiyle herkese açık [RustPress-Releases](https://github.com/hollmmes/RustPress-Releases) deposunda yayımlanır; her sürümde `rustpress.exe` ve
 `rustpress.exe.sha256` bulunur. Uygulama Ayarlar'dan bunları denetler, indirir, doğrular ve kurar.
 
+## 0.1.3 (2026-12-01)
+
+- **Yeni Dashboard:** ortam durum şeridi (Apache, MariaDB, e-posta; tümünü başlat/durdur), son siteler kart olarak
+  (Aç, tek tıkla WP Admin, klasör, e-posta sayısı), Yeni site / Local'den içe aktar kartı, **Dikkat** listesi
+  (sitede yeni WordPress sürümü, okunmamış e-posta, eski ya da hiç olmayan veritabanı yedeği, RustPress
+  güncellemesi), son etkinlik ve küçük sürüm kutucukları.
+- **Bağlantılar (cPanel, salt okuma):** sunucu + kullanıcı + API anahtarı (Windows Kimlik Bilgisi Yöneticisi'nde);
+  alan adları, alan adı başına PHP, veritabanı, disk ve yerel ortamla uyum denetimi. Hosting'in bot koruması
+  (Imunify360) isteği engellerse bunu açıkça söyler.
+- MCP: `what_needs_attention`, `list_connections`, `connection_overview`.
+
 ## 0.1.2 (2026-12-01)
 
 - **Veritabanı sekmesi:** bağlantı bilgisi (parolasız), tablolar (gerçek satır sayısı, boyut), tek tıkla `.sql`
