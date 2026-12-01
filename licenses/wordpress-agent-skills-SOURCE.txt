@@ -1,0 +1,5 @@
+WordPress Agent Skills
+https://github.com/WordPress/agent-skills
+commit 2410a9f553542c213f1605db8e02e70acae8e43a
+date 2026-11-30T18:54:35Z
+license GPL-2.0-or-later (LICENSE)
