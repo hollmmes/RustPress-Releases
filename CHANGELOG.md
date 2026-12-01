@@ -3,6 +3,15 @@
 Sürümler `vMAJOR.MINOR.PATCH` etiketiyle herkese açık [RustPress-Releases](https://github.com/hollmmes/RustPress-Releases) deposunda yayımlanır; her sürümde `rustpress.exe` ve
 `rustpress.exe.sha256` bulunur. Uygulama Ayarlar'dan bunları denetler, indirir, doğrular ve kurar.
 
+## 0.1.4 (2026-12-01)
+
+- Siteler, Bağlantılar, Kütüphane ve Ayarlar Dashboard ile aynı içerik genişliğini kullanır. Site sekmeleri dar pencerelere uyum sağlar.
+- Yeni site sihirbazında port kontrolü arka planda yapılır. Site adı yazılırken port yeniden taranmaz.
+- Apache Lounge paketinde Apache24 alt klasörü korunduğunda site kurulumu doğru Apache yolunu kullanır.
+- **Dashboard geniş ekranda:** içerik ortada (en fazla ~1200 px), site kartları ekran genişliğine göre 2-4 sütun.
+- Saate göre karşılama, tek satırlık özet ve üstte **Yeni site** / **Local'den içe aktar** düğmeleri.
+- Yol gösteren boş durumlar: ortam kurulu değilse "Başlamak için ortamı kur", site yoksa "İlk siteni oluştur".
+
 ## 0.1.3 (2026-12-01)
 
 - **Yeni Dashboard:** ortam durum şeridi (Apache, MariaDB, e-posta; tümünü başlat/durdur), son siteler kart olarak
