@@ -3,6 +3,15 @@
 Sürümler `vMAJOR.MINOR.PATCH` etiketiyle herkese açık [RustPress-Releases](https://github.com/hollmmes/RustPress-Releases) deposunda yayımlanır; her sürümde `rustpress.exe` ve
 `rustpress.exe.sha256` bulunur. Uygulama Ayarlar'dan bunları denetler, indirir, doğrular ve kurar.
 
+## 0.1.2 (2026-12-01)
+
+- **Veritabanı sekmesi:** bağlantı bilgisi (parolasız), tablolar (gerçek satır sayısı, boyut), tek tıkla `.sql`
+  dışa aktarma site klasöründeki `backups` altına (public dışı), onaylı içe aktarma. MCP: `db_tables`, `db_export`.
+- **E-postalar (mail yakalayıcı):** WordPress'in gönderdiği e-postalar RustPress'te toplanır, dışarı gitmez;
+  site ekranında E-postalar sekmesi. Yerelde `wordpress@localhost` göndereni yüzünden başarısız olan `wp_mail()`
+  düzeltildi. MCP: `list_mails`, `get_mail`.
+- Site `AGENTS.md` dosyasında yedek klasörü ve e-posta notu.
+
 ## 0.1.1 (2026-12-01)
 
 - Güncellemeler artık herkese açık sürüm deposundan gelir:
