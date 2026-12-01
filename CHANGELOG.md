@@ -3,6 +3,17 @@
 Sürümler `vMAJOR.MINOR.PATCH` etiketiyle herkese açık [RustPress-Releases](https://github.com/hollmmes/RustPress-Releases) deposunda yayımlanır; her sürümde `rustpress.exe` ve
 `rustpress.exe.sha256` bulunur. Uygulama Ayarlar'dan bunları denetler, indirir, doğrular ve kurar.
 
+## 0.1.5 (2026-12-02)
+
+- **Tüm veriler tek klasörde:** `%USERPROFILE%\.rustpress` (ortam, veritabanları, e-postalar, skill'ler, ayarlar,
+  site kaydı). Önceden `%LOCALAPPDATA%\RustPress` ve `%APPDATA%\RustPress` arasında bölünüyordu; başka bir
+  uygulamanın içinden (ör. Claude masaüstü, MCP) açılan RustPress, Windows'un paket yönlendirmesi yüzünden farklı
+  bir AppData görüyordu. Artık pencere ve MCP aynı verileri görür.
+- İlk açılışta eski veriler kendiliğinden taşınır: hiçbir dosyanın üstüne yazılmaz, eski siteler kayda eklenir,
+  iki farklı veritabanı klasörü asla birleştirilmez. Eski klasörlere `TASINDI.txt` notu bırakılır, ayrıntı
+  `migration.log` dosyasında. Eski konumdaki Apache/MariaDB çalışıyorsa taşıma bir sonraki açılışa ertelenir.
+- Sitelerin `AGENTS.md` ve `wp.cmd` dosyaları yeni yollarla yeniden yazılır.
+
 ## 0.1.4 (2026-12-01)
 
 - Siteler, Bağlantılar, Kütüphane ve Ayarlar Dashboard ile aynı içerik genişliğini kullanır. Site sekmeleri dar pencerelere uyum sağlar.
