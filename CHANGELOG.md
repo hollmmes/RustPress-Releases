@@ -3,6 +3,12 @@
 Sürümler `vMAJOR.MINOR.PATCH` etiketiyle herkese açık [RustPress-Releases](https://github.com/hollmmes/RustPress-Releases) deposunda yayımlanır; her sürümde `rustpress.exe` ve
 `rustpress.exe.sha256` bulunur. Uygulama Ayarlar'dan bunları denetler, indirir, doğrular ve kurar.
 
+## 0.2.0 (2026-12-11)
+
+RustPress 0.2.0 ile masaüstü ve MCP aynı proje listesini kullanır. Yedekler sekmesi yerel SQL ve Carpe Aktar arşivlerini birlikte gösterir. Site bazında başlatma ve durdurma, mobil ve masaüstü Lighthouse raporları, telefon önizlemesi, medya inceleme ve MCP kullanım rehberi bu sürümde yer alır.
+
+Windows'ta kurulu RustPress 0.1.1 ve sonraki sürümlerde Ayarlar → Sürüm ve güncelleme bölümünden güncellemeyi yükleyip uygulamayı yeniden başlatabilirsiniz. 0.1.0 kullananlar aşağıdaki Windows dosyasını elle kurabilir.
+
 ## 0.1.5 (2026-12-02)
 
 - **Tüm veriler tek klasörde:** `%USERPROFILE%\.rustpress` (ortam, veritabanları, e-postalar, skill'ler, ayarlar,
